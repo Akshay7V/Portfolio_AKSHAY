@@ -2,7 +2,7 @@
 
 > A modern personal portfolio website showcasing my projects, skills, and experience.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-brightgreen?style=for-the-badge&logo=vercel)](https://portfolio-akshay-hcce.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-brightgreen?style=for-the-badge&logo=vercel)](https://portfoliosite-akshay.vercel.app)
 
 ---
 
